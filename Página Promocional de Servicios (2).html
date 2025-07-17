@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Servicios Digitales Premium</title>
+  <style>
+    body {
+    background: linear-gradient(135deg, #0f2027 0%, #2c5364 100%);
+    background-image: url('https://cdn.abacus.ai/images/galaxy-bg.jpg'), linear-gradient(135deg, #0f2027 0%, #2c5364 100%);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family: 'Montserrat', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #eee;
+    }
+    .container {
+    max-width: 1000px;
+    margin: 40px auto;
+    background: rgba(30, 30, 60, 0.7);
+    border-radius: 18px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.28);
+    padding: 32px 24px 80px 24px;
+    backdrop-filter: blur(4px);
+    }
+    h1 {
+    text-align: center;
+    color: #00ffe7;
+    margin-bottom: 40px;
+    font-size: 2.8em;
+    letter-spacing: 2px;
+    text-shadow: 0 0 12px #00ffe7, 0 0 24px #7f00ff;
+    }
+    .servicios-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-bottom: 40px;
+    }
+    .servicio {
+    border-radius: 18px;
+    background: linear-gradient(135deg, rgba(44,62,80,0.95) 0%, rgba(123,67,151,0.85) 100%);
+    box-shadow: 0 6px 32px 0 rgba(0,0,0,0.35), 0 0 16px 2px #00ffe7;
+    padding: 24px;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+    border: 2px solid #7f00ff;
+    position: relative;
+    overflow: hidden;
+    }
+    .servicio:before {
+    content: '';
+    position: absolute;
+    top: -40px; left: -40px; right: -40px; bottom: -40px;
+    background: radial-gradient(circle at 70% 30%, rgba(0,255,231,0.12) 0%, transparent 70%);
+    z-index: 0;
+    }
+    .servicio:hover {
+    transform: translateY(-7px) scale(1.03);
+    box-shadow: 0 12px 40px 0 #7f00ff, 0 0 32px 4px #00ffe7;
+    border-color: #00ffe7;
+    }
+    .servicio img {
+    width: 100%;
+    max-width: 220px;
+    height: auto;
+    border-radius: 12px;
+    border: 2.5px solid #00ffe7;
+    margin-bottom: 16px;
+    background: #181828;
+    box-shadow: 0 0 16px #7f00ff44;
+    z-index: 1;
+    position: relative;
+    }
+    .servicio-desc {
+    font-size: 1.13em;
+    color: #fff;
+    line-height: 1.6;
+    min-height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(30,30,60,0.55);
+    border-radius: 8px;
+    padding: 12px;
+    margin-top: 12px;
+    box-shadow: 0 0 8px #00ffe7aa;
+    z-index: 1;
+    position: relative;
+    text-shadow: 0 0 6px #7f00ff99, 0 0 2px #00ffe7cc;
+    }
+    .servicio-desc strong {
+    color: #00ffe7;
+    text-shadow: 0 0 8px #7f00ff, 0 0 2px #fff;
+    }
+    .whatsapp-btn {
+    position: fixed;
+    bottom: 32px;
+    right: 32px;
+    background: linear-gradient(90deg, #00ffe7 0%, #7f00ff 100%);
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    padding: 18px 32px;
+    font-size: 1.3em;
+    font-weight: bold;
+    box-shadow: 0 6px 20px #00ffe799, 0 0 16px #7f00ff99;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    transition: all 0.3s;
+    z-index: 1000;
+    outline: 2px solid #fff2;
+    }
+    .whatsapp-btn:hover {
+    background: linear-gradient(90deg, #7f00ff 0%, #00ffe7 100%);
+    transform: scale(1.07);
+    box-shadow: 0 12px 32px #7f00ffcc, 0 0 32px #00ffe7cc;
+    }
+    .whatsapp-btn img {
+    filter: brightness(0) invert(1) drop-shadow(0 0 6px #00ffe7);
+    }
+    @media (max-width: 768px) {
+    .servicios-grid {
+    grid-template-columns: 1fr;
+    }
+    h1 {
+    font-size: 2.2em;
+    }
+    .whatsapp-btn {
+    bottom: 20px;
+    right: 20px;
+    padding: 14px 24px;
+    font-size: 1.1em;
+    }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🎬 Servicios Digitales Premium 🎬</h1>
+    <div class="servicios-grid">
+      <div class="servicio">
+  <img src="https://cdn.abacus.ai/images/c12bccbd-05a5-42d9-a2bf-1a7b3b92fc26.png" alt="Netflix + Crunchyroll">
+  <div class="servicio-desc">
+    <strong>Netflix + Crunchyroll - 30 Días</strong><br>
+    Descripción: una pantalla de cada uno por un mes disponible en cualquier país precio $80
+  </div>
+</div>
+<div class="servicio">
+  <img src="https://cdn.abacus.ai/images/66de7a33-bb58-4ae5-88de-87a2b4ce4c79.png" alt="Netflix + Disney+ + Max">
+  <div class="servicio-desc">
+    <strong>Netflix + Disney+ + Max - 30 Días</strong><br>
+    Descripción: una pantalla de cada uno por uno disponible precio $100
+  </div>
+</div>
+<div class="servicio">
+  <img src="https://cdn.abacus.ai/images/b12e33c2-3aae-4eae-863b-c21019f78c82.png" alt="Crunchyroll Completo">
+  <div class="servicio-desc">
+    <strong>Crunchyroll Cuenta Completa - 30 Días</strong><br>
+    Descripción: acceso total a una cuenta original de crunchyroll por 30 días precio $45
+  </div>
+</div>
+<div class="servicio">
+  <img src="https://cdn.abacus.ai/images/d15ea097-6537-485a-8102-9426219c1868.png" alt="6 Apps de tu elección">
+  <div class="servicio-desc">
+    <strong>6 Apps de tu elección - 30 Días</strong><br>
+    Descripción: una pantalla de cada uno con un mes funcionar en cualquier país escoge tus aplicaciones preferenciales no aplica chat gpt precio $100
+  </div>
+</div>
+<div class="servicio">
+  <img src="https://cdn.abacus.ai/images/d545fcc1-31d5-4814-a76d-cfe5c9b45b21.png" alt="ChatGPT">
+  <div class="servicio-desc">
+    <strong>ChatGPT Pantalla Compartida - 30 Días</strong><br>
+    Descripción: cuenta compartida de chat gpt válido por 30 días precio $100
+  </div>
+</div>
+<div class="servicio">
+  <img src="https://cdn.abacus.ai/images/4aa4df5a-f806-4d07-ae13-d4c860b1e63e.png" alt="Amazon Prime Video Original">
+  <div class="servicio-desc">
+    <strong>Amazon Prime Video Pantalla Original - 30 Días</strong><br>
+    Descripción: acceso por 30 días uso exclusivo en un solo dispositivo disponible para todos los países precio $30
+  </div>
+</div>
+<div class="servicio">
+  <img src="https://cdn.abacus.ai/images/1a6935c1-99f9-49be-8982-10fbb50c5945.png" alt="Canva Pro Año">
+  <div class="servicio-desc">
+    <strong>Canva Pro - Cuenta Completa Por Un Año</strong><br>
+    Descripción: canva pro durante 12 meses en un solo dispositivo precio $110
+  </div>
+</div>
+<div class="servicio">
+  <img src="https://cdn.abacus.ai/images/a5220ad9-5f63-495e-9f71-ce4ff0210e1a.png" alt="Canva Pro Completa">
+  <div class="servicio-desc">
+    <strong>Canva Pro - Cuenta Completa</strong><br>
+    Descripción: canva pro durante 30 días en un solo dispositivo precio $50
+  </div>
+</div>
+<div class="servicio">
+  <img src="https://cdn.abacus.ai/images/fd4e2a82-2760-46fc-baa4-73d4903dbae6.png" alt="Apple TV">
+  <div class="servicio-desc">
+    <strong>Apple TV Pantalla Original - 30 Días</strong><br>
+    Descripción: acceso a un solo dispositivo por 30 días disponible en cualquier país precio $30
+  </div>
+</div>
+<div class="servicio">
+  <img src="https://cdn.abacus.ai/images/b971c042-8d7e-49d9-a655-6b1e1243fcc0.png" alt="Amazon Prime Video Completa">
+  <div class="servicio-desc">
+    <strong>Amazon Prime Video - Cuenta Completa 30 Días</strong><br>
+    Descripción: acceso total y privada de Amazon prime video por 30 días precio $75
+  </div>
+</div>
+<div class="servicio">
+  <img src="https://cdn.abacus.ai/images/64985ea1-714a-45ee-961b-744e8bee5c22.png" alt="Disney+ Premium Pantalla Original">
+  <div class="servicio-desc">
+    <strong>Disney+ Premium - Pantalla Original 30 Días</strong><br>
+    Descripción: acceso a Disney+ estándar por 30 días sin acceso a todo el contenido ESPN. Exclusivo de un solo dispositivo. Precio $40
+  </div>
+</div>
+<div class="servicio">
+  <img src="https://cdn.abacus.ai/images/b98a4a25-da6d-475e-b8af-8c67589563a2.png" alt="Disney+ Cuenta Completa">
+  <div class="servicio-desc">
+    <strong>Disney+ - Cuenta Completa 30 Días</strong><br>
+    Descripción: acceso total a una cuenta premium de Disney+ 30 días que incluye contenido exclusivo de ESPN precio $130
+  </div>
+</div>
+<div class="servicio">
+  <img src="https://cdn.abacus.ai/images/9b267f06-44b6-4635-9c03-f61647eaa53f.png" alt="HotGo Pantalla Original">
+  <div class="servicio-desc">
+    <strong>HotGo - Pantalla Original 30 Días</strong><br>
+    Descripción: no se autoriza el uso de menores de edad para este servicio precio $50
+  </div>
+</div>
+<div class="servicio">
+  <img src="https://cdn.abacus.ai/images/89149587-ee84-4234-8fe0-7e597e00c33d.png" alt="Disney+ Estándar">
+  <div class="servicio-desc">
+    <strong>Disney+ Estándar - Pantalla Original 30 Días</strong><br>
+    Descripción: disfruta de una pantalla premium original válido por 30 días precio $55
+  </div>
+</div>
+<div class="servicio">
+  <img src="https://cdn.abacus.ai/images/415a1f4e-03d3-4395-b747-5118f2770c23.png" alt="Crunchyroll Pantalla Original">
+  <div class="servicio-desc">
+    <strong>Crunchyroll - Pantalla Original 30 Días</strong><br>
+    Descripción: pantalla original por 30 días en un solo dispositivo precio $25
+  </div>
+</div>
+<div class="servicio">
+  <img src="https://cdn.abacus.ai/images/28e96ae2-50ef-4724-80df-5f81ea86b82e.png" alt="Netflix + Prime Video + Max">
+  <div class="servicio-desc">
+    <strong>Netflix + Prime Video + Max - 30 Días</strong><br>
+    Descripción: una pantalla de cada uno por un mes disponible en cualquier país precio $90
+  </div>
+</div>
+<div class="servicio">
+  <img src="https://cdn.abacus.ai/images/00d360c7-eae2-412c-bc87-997b76063125.png" alt="Netflix + Disney+ Estándar + Max">
+  <div class="servicio-desc">
+    <strong>Netflix + Disney+ Estándar + Max - 30 Días</strong><br>
+    Descripción: una pantalla de cada uno por un mes disponible cualquier país precio $90
+  </div>
+</div>
+<div class="servicio">
+  <img src="https://cdn.abacus.ai/images/3b6a965e-ff04-428d-9903-3ff0b54778a0.png" alt="Netflix + Max">
+  <div class="servicio-desc">
+    <strong>Netflix + Max - 30 Días</strong><br>
+    Descripción: una pantalla para cada uno por un mes disponibles en cualquier país precio $80
+  </div>
+</div>
+<div class="servicio">
+  <img src="https://cdn.abacus.ai/images/389de4b5-5fe5-4493-810d-77977c87926f.png" alt="Netflix + Disney+ Premium">
+  <div class="servicio-desc">
+    <strong>Netflix + Disney+ Premium - 30 Días</strong><br>
+    Descripción: una pantalla de cada uno por un mes disponible para cualquier país precio $90
+  </div>
+</div>
+<div class="servicio">
+  <img src="https://cdn.abacus.ai/images/25d151a6-67d2-4b1f-8202-067fef7267cf.png" alt="Netflix + Prime Video">
+  <div class="servicio-desc">
+    <strong>Netflix + Prime Video - 30 Días</strong><br>
+    Descripción: una pantalla de cada uno con un mes disponible en cualquier país precio $90
+  </div>
+</div>
+<div class="servicio">
+  <img src="https://cdn.abacus.ai/images/0c20d451-cad1-4e7c-9837-ca3b3347d3cf.png" alt="Netflix Pantalla Genérica">
+  <div class="servicio-desc">
+    <strong>Netflix - Pantalla Genérica 30 Días</strong><br>
+    Descripción: acceso por 30 días un perfil precio $50 stock no disponible
+  </div>
+</div>
+<div class="servicio">
+  <img src="https://cdn.abacus.ai/images/9f5a79ab-a9b1-4c06-ad25-a45c626db6aa.png" alt="Paramount+ Cuenta Completa">
+  <div class="servicio-desc">
+    <strong>Paramount+ - Cuenta Completa Original 30 Días</strong><br>
+    Descripción: acceso total a una cuenta premium de Paramount+ 30 días precio $55
+  </div>
+</div>
+<div class="servicio">
+  <img src="https://cdn.abacus.ai/images/78fb5f53-df4d-47e5-8059-b90b485f1ee8.png" alt="Office 365">
+  <div class="servicio-desc">
+    <strong>Office 365 - 1 Año</strong><br>
+    Descripción: accede a Office 365 durante un año en cinco dispositivos con todas las herramientas esenciales de Microsoft precio $10
+  </div>
+</div>
+<div class="servicio">
+  <img src="https://cdn.abacus.ai/images/047ba8f5-c7bc-44fd-afd5-56cc94479532.png" alt="Plex Pantalla Original">
+  <div class="servicio-desc">
+    <strong>Plex - Pantalla Original 30 Días</strong><br>
+    Descripción: plex original por 30 días válida para un solo dispositivo precio $30
+  </div>
+</div>
+<div class="servicio">
+  <img src="https://cdn.abacus.ai/images/bc29abb7-2b25-4229-8c3c-41fddde5a8c0.png" alt="Netflix Cuenta Completa Genérica">
+  <div class="servicio-desc">
+    <strong>Netflix - Cuenta Completa Genérica 30 Días</strong><br>
+    Descripción: acceso por 30 días cuenta completa precio $190 stock no disponible
+  </div>
+</div>
+<div class="servicio">
+  <img src="https://cdn.abacus.ai/images/0d65adb8-85bf-40ec-a94e-4918e541ba2c.png" alt="Max Platino Pantalla Original">
+  <div class="servicio-desc">
+    <strong>Max Platino - Pantalla Original</strong><br>
+    Descripción: acceso por 30 días un perfil precio $30 stock todo disponible
+  </div>
+</div>
+<div class="servicio">
+  <img src="https://cdn.abacus.ai/images/f2fe311d-bec3-4324-8bd3-8b97db48596c.png" alt="Max Genérica Pantalla">
+  <div class="servicio-desc">
+    <strong>Max - Genérica Pantalla 30 Días</strong><br>
+    Descripción: funcional en cualquier punto exclusivo en un solo dispositivo precio $25 stock no disponible
+  </div>
+</div>
+<div class="servicio">
+  <img src="https://cdn.abacus.ai/images/0413bfff-c65e-4b85-a692-88c0739ed88a.png" alt="Max Estándar Cuenta Completa">
+  <div class="servicio-desc">
+    <strong>Max Estándar - Cuenta Completa 30 Días</strong><br>
+    Descripción: cuenta privada tres dispositivos precio $75 stock no disponible
+  </div>
+</div>
+<div class="servicio">
+  <img src="https://cdn.abacus.ai/images/dd5684ae-2f42-41f8-afde-32f2cbca75ed.png" alt="Jellyfin Pantalla Original">
+  <div class="servicio-desc">
+    <strong>Jellyfin - Pantalla Original 30 Días</strong><br>
+    Descripción: un solo dispositivo precio $50
+  </div>
+</div>
+<div class="servicio">
+  <img src="https://cdn.abacus.ai/images/6b38abc7-e49e-4c5d-ac19-ea9b62e7378f.png" alt="Duolingo Pro">
+  <div class="servicio-desc">
+    <strong>Duolingo Pro - Cuenta Completa 30 Días</strong><br>
+    Descripción: duolingo pro por un mes en un solo dispositivo precio $40
+  </div>
+</div>
+<div class="servicio">
+  <img src="https://cdn.abacus.ai/images/937d6ade-a40f-41bf-99b5-2498b2b312b4.png" alt="Max Platino Cuenta Completa">
+  <div class="servicio-desc">
+    <strong>Max Platino - Cuenta Completa 30 Días</strong><br>
+    Descripción: cuenta privada cuatro dispositivos precio $90
+  </div>
+</div>
+<div class="servicio">
+  <img src="https://cdn.abacus.ai/images/0bfa08e1-e20b-45e4-a81f-0e34c255756f.png" alt="Paramount+ Pantalla Original">
+  <div class="servicio-desc">
+    <strong>Paramount+ - Pantalla Original 30 Días</strong><br>
+    Descripción: un solo dispositivo disponible en cualquier país precio 45 pesos
+  </div>
+</div>
+<div class="servicio">
+  <img src="https://cdn.abacus.ai/images/29862702-4d3c-4738-9bc0-41afc9a9d800.png" alt="Netflix Pantalla Original México">
+  <div class="servicio-desc">
+    <strong>Netflix - Pantalla Original México 30 Días</strong><br>
+    Descripción: un solo dispositivo precio $80 stock no disponible
+  </div>
+</div>
+<div class="servicio">
+  <img src="https://cdn.abacus.ai/images/4e517bbd-ec09-4f97-b457-a2cd55dc6ffd.png" alt="Plex Cuenta Original">
+  <div class="servicio-desc">
+    <strong>Plex - Cuenta Original 30 Días</strong><br>
+    Descripción: acceso total a una cuenta premium de Plex original por 30 días precio $55
+  </div>
+</div>
+<div class="servicio">
+  <img src="https://cdn.abacus.ai/images/c4b56ed2-515f-4cef-bfd1-7fe87fee98ba.png" alt="PornHub Premium">
+  <div class="servicio-desc">
+    <strong>PornHub - Pantalla Premium 30 Días</strong><br>
+    Descripción: un solo dispositivo y se debe usar responsablemente. Si se incumplen las reglas puede ocasionar bloqueo. Precio $30
+  </div>
+</div>
+<div class="servicio">
+  <img src="https://cdn.abacus.ai/images/8f39f8cc-027f-40fb-b74f-56c7502678e5.png" alt="Spotify Cuenta Original 3 Meses">
+  <div class="servicio-desc">
+    <strong>Spotify - Cuenta Original 3 Meses</strong><br>
+    Descripción: música sin interrupciones por tres meses precio $90
+  </div>
+</div>
+<div class="servicio">
+  <img src="https://cdn.abacus.ai/images/0d5076b9-3620-49a5-a8e5-d4543c6db2a8.png" alt="ViX+ Cuenta Completa Original">
+  <div class="servicio-desc">
+    Descripción funcional en cualquier país precio 35 pesos
+  </div>
+</div>
+<div class="servicio">
+  <img src="https://cdn.abacus.ai/images/0d2f061f-34f6-47c9-8782-66fa7e81e8d8.png" alt="YouTube Premium 4 Meses">
+  <div class="servicio-desc">
+    $1Descripción yo tuve premium por 4 meses con acceso a contenido sin anuncios y YouTube music precio $110
+  </div>
+</div>
+<div class="servicio">
+  <img src="https://cdn.abacus.ai/images/b6b0bada-5004-4119-be84-e89cabefd0c1.png" alt="Viki Rakuten Pantalla Original">
+  <div class="servicio-desc">
+    Descripción un solo dispositivo y se debe usar responsablemente si se incumplen las reglas puede ocasionar bloqueos precio $30</div>
+</div>
+<div class="servicio">
+  <img src="https://cdn.abacus.ai/images/9105aa43-52e3-404a-b942-5b15116701ae.png" alt="YouTube Premium 30 Días">
+  <div class="servicio-desc">
+    Descripción YouTube premium por un mes con acceso a contenido sin anuncios y YouTube music precio 55 pesos
+  </div>
+</div>
+<div class="servicio">
+  <img src="https://cdn.abacus.ai/images/1dae129a-760d-4de1-ad8c-dabd98f2e1cd.png" alt="Viki Rakuten Cuenta Completa Original">
+  <div class="servicio-desc">
+    Descripción cuenta funcional en cualquier país precio $50
+  </div>
+</div>
+<div class="servicio">
+  <img src="https://cdn.abacus.ai/images/85ea6b10-fe20-4a60-82f1-09b322a7bc51.png" alt="Spotify Cuenta Original 30 Días">
+  <div class="servicio-desc">
+    <strong>Spotify - Cuenta Original 30 Días</strong><br>
+    Descripción: spoty original por 30 días válido para un solo dispositivo precio $60
+  </div>
+</div>
+<div class="servicio">
+  <img src="https://cdn.abacus.ai/images/1812f864-115f-4d19-9c3b-f3f35fd121e6.png" alt="ViX+ Pantalla Original">
+  <div class="servicio-desc">
+    Descripción original por 30 días válida para un solo dispositivo cualquier país precio $30
+  </div>
+</div>
+<div class="servicio">
+  <img src="https://cdn.abacus.ai/images/393b5b0f-e740-4e46-ad11-221f74a8d2a9.png" alt="Universal Pantalla Original">
+  <div class="servicio-desc">
+    <strong>Universal - Pantalla Original 30 Días</strong><br>
+    Agrega aquí la descripción de Universal streaming
+  </div>
+</div>
+<div class="servicio">
+  <img src="https://cdn.abacus.ai/images/6ce1cdf2-55a5-491b-85c9-78aa274e48fa.png" alt="Disney+ Estándar Cuenta Original">
+  <div class="servicio-desc">
+    $1Descripción acceso completo a una cuenta de estándar 30 días no incluye todo el contenido ESPN precio $90
+  </div>
+</div>
+    </div>
+  </div>
+  <a class="whatsapp-btn" href="https://wa.me/5216391094116" target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" width="28">
+    ¡Contáctanos por WhatsApp!
+  </a>
+</body>
+</html>
