@@ -1,0 +1,208 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+:root {
+    --primary-color: #ff00ff; /* Rosa Neón */
+    --secondary-color: #00ffff; /* Cian Neón */
+    --background-color: #1a052a; /* Morado Oscuro Espacial */
+    --card-background: #2a0845;
+    --text-color: #f0f0f0;
+    --font-family: 'Press Start 2P', cursive;
+}
+
+body {
+    font-family: var(--font-family);
+    background-color: var(--background-color);
+    color: var(--text-color);
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+header {
+    width: 100%;
+    border-bottom: 3px solid var(--primary-color);
+    margin-bottom: 20px;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+}
+
+header h1 {
+    font-size: 2em;
+    color: var(--primary-color);
+    text-shadow: 0 0 5px var(--primary-color);
+}
+
+.controls {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+select, button {
+    font-family: var(--font-family);
+    background-color: var(--card-background);
+    color: var(--secondary-color);
+    border: 2px solid var(--secondary-color);
+    padding: 8px;
+    cursor: pointer;
+}
+
+#cart-status {
+    font-size: 1em;
+    color: var(--secondary-color);
+}
+
+main {
+    flex: 3; /* Ocupa más espacio */
+}
+
+.edit-mode-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+    background-color: var(--card-background);
+    padding: 10px;
+    border: 2px solid var(--secondary-color);
+    width: fit-content;
+}
+
+/* Estilos para el interruptor (toggle switch) */
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 60px;
+    height: 34px;
+}
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #ccc;
+    transition: .4s;
+    border-radius: 34px;
+}
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 26px;
+    width: 26px;
+    left: 4px;
+    bottom: 4px;
+    background-color: white;
+    transition: .4s;
+    border-radius: 50%;
+}
+input:checked + .slider {
+    background-color: var(--primary-color);
+}
+input:checked + .slider:before {
+    transform: translateX(26px);
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.product-card {
+    background-color: var(--card-background);
+    border: 2px solid var(--primary-color);
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 15px var(--primary-color);
+}
+
+.product-image {
+    width: 100%;
+    height: 150px;
+    background: linear-gradient(45deg, var(--primary-color), var(--secondary-color));
+    margin-bottom: 15px;
+}
+
+.product-name {
+    font-size: 1.2em;
+    color: var(--text-color);
+}
+
+.product-price {
+    font-size: 1em;
+    color: var(--secondary-color);
+    margin: 10px 0;
+}
+
+.add-to-cart-btn {
+    background-color: transparent;
+    color: var(--secondary-color);
+    border: 2px solid var(--secondary-color);
+    padding: 10px 15px;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.add-to-cart-btn:hover {
+    background-color: var(--secondary-color);
+    color: var(--background-color);
+}
+
+aside#cart-container {
+    flex: 1; /* Ocupa menos espacio */
+    min-width: 300px;
+    background-color: var(--card-background);
+    border: 2px solid var(--secondary-color);
+    padding: 20px;
+    height: fit-content;
+}
+
+#cart-container h2 {
+    color: var(--secondary-color);
+    text-align: center;
+    border-bottom: 2px solid var(--secondary-color);
+    padding-bottom: 10px;
+}
+
+#cart-items {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#cart-items li {
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px dashed var(--primary-color);
+}
+
+#cart-total {
+    font-size: 1.2em;
+    text-align: right;
+    margin-top: 20px;
+    color: var(--secondary-color);
+}
+
+/* Clase para indicar elementos editables */
+[contenteditable="true"] {
+    outline: 2px dashed var(--secondary-color);
+    background-color: rgba(0, 255, 255, 0.1);
+}

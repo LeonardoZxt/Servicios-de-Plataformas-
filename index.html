@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dulcería Cósmica</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-content">
+            <h1>Dulcería Cósmica</h1>
+            <div class="controls">
+                <div class="branch-selector">
+                    <label for="branch">Sucursal:</label>
+                    <select name="branch" id="branch">
+                        <option value="luna">Base Lunar</option>
+                        <option value="marte">Colonia Marciana</option>
+                        <option value="titan">Anillos de Titán</option>
+                    </select>
+                </div>
+                <div id="cart-status">
+                    🛒 Carrito: <span id="cart-count">0</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="edit-mode-container">
+            <label class="switch">
+                <input type="checkbox" id="edit-mode-toggle">
+                <span class="slider"></span>
+            </label>
+            <span>Modo Edición</span>
+        </div>
+
+        <div id="product-grid" class="product-grid">
+            <!-- Los productos se agregarán aquí, o se pueden predefinir -->
+            <div class="product-card" data-id="1" data-name="Gominolas Galácticas" data-price="5.99">
+                <div class="product-image"></div>
+                <h2 class="product-name" contenteditable="false">Gominolas Galácticas</h2>
+                <p class="product-price" contenteditable="false">Precio: $<span>5.99</span></p>
+                <button class="add-to-cart-btn">Agregar al Carrito</button>
+            </div>
+            <div class="product-card" data-id="2" data-name="Chicle de Agujero Negro" data-price="3.50">
+                <div class="product-image"></div>
+                <h2 class="product-name" contenteditable="false">Chicle de Agujero Negro</h2>
+                <p class="product-price" contenteditable="false">Precio: $<span>3.50</span></p>
+                <button class="add-to-cart-btn">Agregar al Carrito</button>
+            </div>
+            <div class="product-card" data-id="3" data-name="Paleta de Saturno" data-price="7.25">
+                <div class="product-image"></div>
+                <h2 class="product-name" contenteditable="false">Paleta de Saturno</h2>
+                <p class="product-price" contenteditable="false">Precio: $<span>7.25</span></p>
+                <button class="add-to-cart-btn">Agregar al Carrito</button>
+            </div>
+        </div>
+    </main>
+
+    <aside id="cart-container">
+        <h2>Mi Carrito</h2>
+        <ul id="cart-items">
+            <!-- Los artículos del carrito aparecerán aquí -->
+        </ul>
+        <p id="cart-total">Total: $0.00</p>
+    </aside>
+
+    <script src="script.js"></script>
+</body>
+</html>
